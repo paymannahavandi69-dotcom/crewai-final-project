@@ -1,0 +1,8 @@
+crewai[litellm]
+crewai-tools
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+pydantic

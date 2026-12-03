@@ -1,0 +1,1 @@
+This is a sample document for testing the RAG system. FastAPI is a modern, fast web framework for building APIs with Python
